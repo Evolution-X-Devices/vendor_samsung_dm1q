@@ -16,6 +16,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm1q/proprietary/odm/firmware/evass.mbn:$(TARGET_COPY_OUT_ODM)/firmware/evass.mbn \
     vendor/samsung/dm1q/proprietary/odm/firmware/evass.mdt:$(TARGET_COPY_OUT_ODM)/firmware/evass.mdt \
     vendor/samsung/dm1q/proprietary/odm/firmware/vpu30_4v.mbn:$(TARGET_COPY_OUT_ODM)/firmware/vpu30_4v.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/etc/SoundBoosterParam.txt:$(TARGET_COPY_OUT_VENDOR)/etc/SoundBoosterParam.txt \
     vendor/samsung/dm1q/proprietary/vendor/etc/acdbdata/kalama_mtp/acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/acdb_cal.acdb \
     vendor/samsung/dm1q/proprietary/vendor/etc/acdbdata/kalama_mtp/workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/kalama_mtp/workspaceFileXml.qwsp \
     vendor/samsung/dm1q/proprietary/vendor/etc/audio_effects_haptic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects_haptic.xml \
@@ -147,6 +148,16 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/dm1q/proprietary/vendor/firmware/qca6490/bdwlang.elf2:$(TARGET_COPY_OUT_VENDOR)/firmware/qca6490/bdwlang.elf2 \
     vendor/samsung/dm1q/proprietary/vendor/firmware/qca6490/m3.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca6490/m3.bin \
     vendor/samsung/dm1q/proprietary/vendor/firmware/qca6490/regdb.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/qca6490/regdb.bin \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.b20:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.b20 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/CAMERA_ICP.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/CAMERA_ICP.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/a740_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.b02 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/a740_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/a740_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/a740_zap.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/evass.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.b19 \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/evass.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.mbn \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/evass.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/evass.mdt \
+    vendor/samsung/dm1q/proprietary/vendor/firmware/sku/kor/vpu30_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/sku/kor/vpu30_4v.mbn \
     vendor/samsung/dm1q/proprietary/vendor/firmware/tsp_stm/fts2ba61y_dm1q.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_stm/fts2ba61y_dm1q.bin \
     vendor/samsung/dm1q/proprietary/vendor/firmware/tsp_stm/fts2ba61y_dm1q_boe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tsp_stm/fts2ba61y_dm1q_boe.bin \
     vendor/samsung/dm1q/proprietary/vendor/firmware/vpu20_4v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_4v.mbn \
@@ -337,8 +348,6 @@ PRODUCT_PACKAGES += \
     sensors.grip \
     sensors.ssc \
     libaudiosaplus_sec \
-    libswdap \
-    libswspatializer \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.bttpi-V2-ndk \
@@ -348,5 +357,4 @@ PRODUCT_PACKAGES += \
     bttpi-saidl.xml \
     factory.ssc \
     android.hardware.bluetooth@1.1-service-qti \
-    vendor.samsung.hardware.thermal@1.0-service \
     qms
